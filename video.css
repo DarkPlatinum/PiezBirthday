@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color:#DADDEE;
+}
+
+
+
+h1 {
+    font-family: sans-serif;
+    letter-spacing: -2px;
+    font-size: 75px;
+    font-weight: 900;
+    color: black;
+    /* very light outline */
+    -webkit-text-stroke: 0.4px rgba(0, 0, 0, 0.25);
+
+    /* soft depth shadow */
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+    
+    font-family: "Concert One", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    background-color: #9BAFE4;
+    box-shadow:
+      0 4px 12px rgba(0, 0, 0, 0.12),
+      0 12px 30px rgba(0, 0, 0, 0.08);
+    border: 1
+    px solid black;
+    
+      
+ 
+}
+
+.align-center {
+    text-align: center;
+    margin: 10px auto;
+}
+
+video{
+    width: 750px;
+    margin: 50px 0px 50px 0px;
+    border: 5px solid white;
+    border-radius: 12px;
+}
+
+video:fullscreen {
+    border: none;
+    border-radius: 0;
+  }
+
+  .box {
+    box-shadow:
+      0 4px 12px rgba(0, 0, 0, 0.12),
+      0 12px 30px rgba(0, 0, 0, 0.08);
+  }
+
+
+.centervid {
+
+    display: flex;
+    justify-content: center;
+}
+
